@@ -1,0 +1,49 @@
+{
+    "user_emails_db": {
+        "admin123": [
+            {
+                "email": "alesajordan45@gmail.com",
+                "app_password": "d3ZmayBzaXBlIGdudWsgZGp5bQ=="
+            }
+        ],
+        "Emily": [],
+        "member2": [],
+        "alina": []
+    },
+    "email_counters": {
+        "alesajordan45@gmail.com": 1
+    },
+    "campaigns": {
+        "admin123": [],
+        "Emily": [],
+        "member2": [],
+        "alina": []
+    },
+    "send_logs": {
+        "admin123": [],
+        "Emily": [],
+        "member2": [],
+        "alina": []
+    },
+    "activity_logs": [],
+    "employee_statistics": {
+        "admin123": {
+            "total_emails": 0,
+            "successful_emails": 0,
+            "failed_emails": 0,
+            "updated_at": "2026-06-02 11:11:28"
+        },
+        "Emily": {
+            "total_emails": 0,
+            "successful_emails": 0,
+            "failed_emails": 0,
+            "updated_at": "2026-06-02 11:11:28"
+        },
+        "member2": {
+            "total_emails": 0,
+            "successful_emails": 0,
+            "failed_emails": 0,
+            "updated_at": "2026-06-02 11:11:28"
+        }
+    }
+}

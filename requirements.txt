@@ -1,0 +1,5 @@
+streamlit
+pandas
+openpyxl
+pillow
+# pymongo   # uncomment this line only if you switch NEXMOVE_DB_BACKEND to "mongodb" (see storage.py)
