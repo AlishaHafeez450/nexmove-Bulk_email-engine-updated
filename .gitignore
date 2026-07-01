@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Database files
+*.db
+*.sqlite3
+
+# Session files
+login_session.json
+
+# User-generated data
+user_data.json
+
+# Secret keys
+.nexmove_secret.key
+
+# OS files
+.DS_Store
+Thumbs.db
